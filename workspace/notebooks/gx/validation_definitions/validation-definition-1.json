@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "d1cc4a4b-5342-479b-94ae-6f1b546e938b",
+      "name": "amazon-1"
+    },
+    "batch_definition": {
+      "id": "ed75f049-0b0f-4c45-b5de-2ab49ca83b06",
+      "name": "batch-definition-1"
+    },
+    "datasource": {
+      "id": "f20068bc-3f85-4b8a-9bc4-7dec05d7f452",
+      "name": "amazon_clean_sales_2025"
+    }
+  },
+  "id": "b478be60-b4ed-4505-a03c-7d937a4ebba8",
+  "name": "validation-definition-1",
+  "suite": {
+    "id": "da872168-ff16-4bb8-854d-f297ec7708d6",
+    "name": "expectation-amazon-dataset-1"
+  }
+}

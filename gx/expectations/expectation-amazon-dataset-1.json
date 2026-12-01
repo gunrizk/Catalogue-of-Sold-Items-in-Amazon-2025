@@ -1,0 +1,106 @@
+{
+  "expectations": [
+    {
+      "id": "89b9f749-91d0-41e4-99d1-4d65a4aa5ef9",
+      "kwargs": {
+        "column": "price"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "88dda6ba-ad27-4fb8-a096-98178772e39d",
+      "kwargs": {
+        "column": "rating",
+        "max_value": 5.0,
+        "min_value": 0.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_max_to_be_between"
+    },
+    {
+      "id": "2cc9db37-0809-4f68-91e1-7e01e6cdb5ba",
+      "kwargs": {
+        "column": "title"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    },
+    {
+      "id": "dc79d9a0-55f6-41b7-b827-cd945ca7d154",
+      "kwargs": {
+        "column": "is_sponsored",
+        "value_set": [
+          "Sponsored",
+          "Organic"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_in_set"
+    },
+    {
+      "id": "98399fdc-50ef-4fed-8f30-86b4af91cb6f",
+      "kwargs": {
+        "column": "number_of_reviews",
+        "type_list": [
+          "int",
+          "int64",
+          "int32",
+          "IntegerType",
+          "LongType"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_in_type_list"
+    },
+    {
+      "id": "b3fa49ea-7e11-415c-aa6d-b5aa440cbc20",
+      "kwargs": {
+        "max_value": 8.0,
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_table_column_count_to_be_between"
+    },
+    {
+      "id": "c38440fa-fdf2-442e-b717-70a109559fad",
+      "kwargs": {
+        "value": 8
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_table_column_count_to_equal"
+    },
+    {
+      "id": "0c29730b-00de-43ce-954b-46f2446e244a",
+      "kwargs": {
+        "value": 8443
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_table_row_count_to_equal"
+    },
+    {
+      "id": "52ee04ac-cbcd-4c74-832a-6bf98fd80e70",
+      "kwargs": {
+        "column": "image_url",
+        "regex": "amazon\\.com"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_match_regex"
+    }
+  ],
+  "id": "da872168-ff16-4bb8-854d-f297ec7708d6",
+  "meta": {
+    "great_expectations_version": "1.24.1"
+  },
+  "name": "expectation-amazon-dataset-1",
+  "notes": null
+}
